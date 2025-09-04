@@ -1,0 +1,414 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(245, 245, 249);
+    position: relative;
+}
+
+.time {
+
+    background-color: rgb(104, 105, 105);
+    width: 500px;
+    min-height: 100px;
+    top: 35%;
+    left: 35%;
+    color: white;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.time span {
+
+    display: inline;
+    width: 70px;
+    top: -5px;
+    font-size: 52px;
+    position: relative;
+    text-align: center;
+}
+
+/* .buttons{
+    
+    width: 100px;
+    min-height: 100px;
+    top: 50%;
+    left: 35%;
+    color: white;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    margin-left: 20px;
+} */
+.btn {
+    /* position: absolute; */
+    padding: 20px 40px;
+    margin-left: 10px;
+
+}
+
+#btn1 {
+    margin-top: 20px;
+    margin-left: 30px;
+    position: absolute;
+    top: 50%;
+    left: 36%;
+    background-color: red;
+    border: none;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#btn2 {
+    margin-top: 20px;
+    margin-left: 60px;
+    position: absolute;
+    top: 50%;
+    left: 44%;
+    background-color: green;
+    border: none;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#btn3 {
+    margin-top: 20px;
+    margin-left: 90px;
+    position: absolute;
+    top: 50%;
+    left: 52%;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: yellow;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* mobile */
+@media (max-width: 600px) {
+    
+
+    .time {
+
+        background-color:white;
+        color: black;
+        font-weight: bold;
+        width: 12rem;
+        margin-left: -20px;
+        min-height: 100px;
+        top: 35%;
+        /* left: 25%; */
+        /* color: white; */
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+    }
+
+    #btn1 {
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+        margin-left: -70px;
+        /* margin-right: 10px; */
+        width: 80px;
+        /* fixed width (adjust as needed) */
+        height: 50px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+
+    #btn2 {
+        margin-left: 10px;
+        margin-right: 10px;
+        width: 80px;
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+
+        /* width: 100px;             fixed width (adjust as needed) */
+        height: 50px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+
+    #btn3 {
+        margin-left: 90px;
+        margin-right: 10px;
+        width: 80px;
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+
+        /* width: 100px;             fixed width (adjust as needed) */
+        height: 50px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+}
+
+/* // pad */
+@media (max-width: 1200px) and (min-width:600px) {
+    
+
+    .time {
+
+         background-color:white;
+        color: black;
+        width: 50%;
+        font-weight: bold;
+        margin-left: -100px;
+        min-height: 100px;
+        top: 35%;
+        /* left: 25%; */
+        /* color: white; */
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+    }
+
+    #btn1 {
+        /* padding: 0px 20px; */
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1.6rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+        margin-left: -70px;
+        /* margin-right: 10px; */
+        width: 100px;
+        /* fixed width (adjust as needed) */
+        height: 60px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+
+    #btn2 {
+        margin-left: 10px;
+        margin-right: 10px;
+        /* width: 80px; */
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1.6rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+
+       width: 100px;
+        /* fixed width (adjust as needed) */
+        height: 60px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+
+    #btn3 {
+        margin-left: 90px;
+        margin-right: 10px;
+        /* width: 80px; */
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1.6rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+
+        width: 100px;
+        /* fixed width (adjust as needed) */
+        height: 60px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+
+}
+
+/* Huge Screen */
+
+@media (min-width: 1200px) {
+    
+
+    .time {
+
+         background-color:white;
+        color: black;
+        width: 50%;
+        font-weight: bold;
+        margin-left: -100px;
+        min-height: 100px;
+        top: 35%;
+        /* left: 25%; */
+        /* color: white; */
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+    }
+
+    #btn1 {
+        /* padding: 0px 20px; */
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1.6rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+        margin-left: 40px;
+        margin-top: 40px;
+        /* margin-right: 10px; */
+        width: 100px;
+        /* fixed width (adjust as needed) */
+        height: 60px;
+        /* fixed height */
+        box-sizing: border-box;
+    }
+
+    #btn2 {
+        margin-top: 40px;
+        margin-left: 80px;
+        margin-right: 10px;
+        /* width: 80px; */
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1.6rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+
+       width: 100px;
+        /* fixed width (adjust as needed) */
+        height: 60px;
+        /* fixed height */
+        box-sizing: border-box;
+        
+    }
+
+    #btn3 {
+        margin-top: 40px;
+        margin-left: 120px;
+        margin-right: 10px;
+        /* width: 80px; */
+        padding: 10px 20px;
+        /* space inside button */
+        border: none;
+        border-radius: 100px;
+        /* rounded corners */
+        font-size: 1.6rem;
+        /* text scales better */
+        font-weight: bold;
+        color: black;
+        cursor: pointer;
+
+        display: flex;
+        /* center text horizontally & vertically */
+        align-items: center;
+        justify-content: center;
+
+        width: 100px;
+        /* fixed width (adjust as needed) */
+        height: 60px;
+        /* fixed height */
+        box-sizing: border-box;
+        
+    }
+
+}
